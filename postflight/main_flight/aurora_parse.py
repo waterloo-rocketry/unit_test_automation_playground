@@ -156,7 +156,11 @@ with open(file_path, "r") as file:
     wb = load_workbook(output_file_path)
     ws = wb['altimu_meas']
     ws.cell(row=2, column=1).value = "time_ms"
-    ws.delete_rows(3)
+    ws.delete_rows(1)
+    row = ["time_ms", "pressure", "temp", "vel_x", "accel_x", "vel_y", "accel_y", "vel_z", "accel_z", "mag_x", "mag_y", "mag_z"]
+    for i in range(1, 13):
+        ws.cell(row = 1, column = i).value = row[i-1] 
+    ws.delete_rows(2)
     wb.save(output_file_path)
 
         
