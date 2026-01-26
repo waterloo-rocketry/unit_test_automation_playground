@@ -1,3 +1,9 @@
+# Post-Flight Processing Repo
+
+This repo is a copy of Waterloo Rocketry 2025 Launch Canada Aurora flight firmware. 
+
+---
+
 # Canards Processor Board Firmware
 Firmware for the 2024-2025 processor board, performing state estimation and control for the canards system. Project documentation can be found in the team Google Drive.
 
